@@ -157,11 +157,8 @@ Inspired by finance open-source ML projects and best practices for secure develo
 
 ### 📣 Contact
 
-For questions or collaborations, open an issue or connect via [GitHub](https://github.com/Aadityaamlan-Panda).
+For questions or collaborations, open an issue or connect via [GitHub](https://github.com/Arjit160).
 
-***
-
-**Happy Trading & Learning!** 🚀
 
 
 
